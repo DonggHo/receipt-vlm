@@ -1,0 +1,10 @@
+# torch / torchvision 은 Colab에 기본 설치됨. 로컬은 https://pytorch.org 에서 CUDA 버전에 맞게 설치
+transformers==4.57.6
+peft==0.22.0
+accelerate>=1.0
+bitsandbytes>=0.45 ; platform_system != "Darwin"
+pillow
+numpy
+matplotlib
+tqdm
+gradio>=4.0
